@@ -1,0 +1,103 @@
+ 
+   body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.container {
+    width: 420px;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    color: white;
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+
+textarea {
+    width: 400px;
+    height: 90px;
+    margin: 12px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    resize: none;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.9);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+select:hover {
+    background: white;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+.output {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    min-height: 60px;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
